@@ -1,16 +1,20 @@
-## Hi there 👋
+# 你好，这里是老刘实测室 👋
 
-<!--
-**lxj622/lxj622** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+不搬运，只写亲手试过的 AI 工具和教程。
 
-Here are some ideas to get you started:
+每个工具都亲自装一遍、跑一遍，写清楚怎么用、免费吗、和同类比哪个好，给想用 AI 但不懂技术的普通人看。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 博客首页：https://laoliushice.blogspot.com/
+- 新手从这里开始（全部文章导航）：https://laoliushice.blogspot.com/p/blog-page_23.html
+
+## 主要写这三类
+- AI实测：新模型、新工具上手实测，有真实数据
+- 实用工具：电脑手机效率工具、免费软件、使用技巧
+- 免费资源：正规免费的 AI 平台和学习资源
+
+## 原则
+- 每篇都亲手测过，没测的不下结论
+- 只推官方下载地址
+- 文章由作者与 AI 一起实测整理
+
+欢迎收藏博客，想看哪个工具的实测，可以在博客留言。
